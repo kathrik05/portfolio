@@ -91,7 +91,7 @@ export function Header() {
           Work
         </Link>
         <Link to="/about" className={getLinkClass("/about")}>About me</Link>
-        <a href="/resume.pdf" target="_blank" rel="noreferrer" className={getLinkClass("/resume")}>Resume</a>
+        <a href="/karthik_resume.pdf" target="_blank" rel="noreferrer" className={getLinkClass("/resume")}>Resume</a>
       </div>
 
       {/* CTA button */}
