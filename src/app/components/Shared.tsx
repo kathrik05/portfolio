@@ -91,7 +91,7 @@ export function Header() {
           Work
         </Link>
         <Link to="/about" className={getLinkClass("/about")}>About me</Link>
-        <a href="/karthik_resume.pdf" target="_blank" rel="noreferrer" className={getLinkClass("/resume")}>Resume</a>
+        <a href="/karthik_design.pdf" target="_blank" rel="noreferrer" className={getLinkClass("/resume")}>Resume</a>
       </div>
 
       {/* CTA button */}
@@ -113,7 +113,7 @@ export function Header() {
           <div className="flex flex-col gap-8 mt-16 items-center">
             <Link onClick={() => setIsMenuOpen(false)} to="/" className="text-2xl font-medium text-[#333333]">Work</Link>
             <Link onClick={() => setIsMenuOpen(false)} to="/about" className="text-2xl font-medium text-[#333333]">About me</Link>
-            <a onClick={() => setIsMenuOpen(false)} href="/karthik_resume.pdf" target="_blank" rel="noreferrer" className="text-2xl font-medium text-[#333333]">Resume</a>
+            <a onClick={() => setIsMenuOpen(false)} href="/karthik_design.pdf" target="_blank" rel="noreferrer" className="text-2xl font-medium text-[#333333]">Resume</a>
             <a onClick={() => setIsMenuOpen(false)} href="mailto:work.hkarthik@gmail.com" className="bg-[#041F39] text-[#f8fafb] px-8 py-3 rounded-full mt-8 shadow-md">Get in Touch</a>
           </div>
         </div>
